@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><title>Bank Aspirasi Polimedia</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#7d93b7", "primary-fixed": "#d5e3ff", "tertiary": "#001827", "secondary-fixed": "#dbe1ff", "on-primary-fixed": "#021c3a", "tertiary-fixed-dim": "#89ceff", "surface": "#f8f9ff", "on-secondary-fixed-variant": "#003ea8", "surface-variant": "#d3e4fe", "on-secondary-container": "#fefcff", "inverse-surface": "#213145", "primary-fixed-dim": "#b2c7ee", "surface-container-low": "#eff4ff", "inverse-on-surface": "#eaf1ff", "on-surface-variant": "#44474e", "surface-dim": "#cbdbf5", "on-tertiary": "#ffffff", "surface-container": "#e5eeff", "secondary-container": "#316bf3", "on-tertiary-fixed-variant": "#004c6e", "on-background": "#0b1c30", "primary": "#001632", "on-secondary-fixed": "#00174b", "surface-tint": "#4a5f81", "on-primary-fixed-variant": "#324768", "on-tertiary-fixed": "#001e2f", "on-secondary": "#ffffff", "surface-bright": "#f8f9ff", "background": "#f8f9ff", "surface-container-high": "#dce9ff", "on-surface": "#0b1c30", "primary-container": "#142b4a", "on-primary": "#ffffff", "tertiary-container": "#002e45", "surface-container-highest": "#d3e4fe", "error": "#ba1a1a", "inverse-primary": "#b2c7ee", "secondary": "#0051d5", "on-tertiary-container": "#009bdc", "on-error-container": "#93000a", "outline-variant": "#c4c6ce", "tertiary-fixed": "#c9e6ff", "outline": "#74777e", "error-container": "#ffdad6", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#b4c5ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "1rem", "margin": "1rem", "space-sm": "0.5rem", "space-lg": "1.25rem", "gutter": "1rem", "space-xl": "1.5rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["Inter"], "headline-lg": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "label-md": ["Inter"], "title-md": ["Inter"], "body-lg": ["Inter"], "body-sm": ["Inter"], "headline-sm": ["Space Grotesk"], "display-lg": ["Space Grotesk"], "body-md": ["Inter"], "title-sm": ["Inter"], "label-sm": ["Inter"] }, fontSize: { "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "title-sm": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="pt-safe"><div class="h-6 px-6 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm"><span>09:41</span><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[14px]">battery_full</span></div></div><div class="h-16 px-4 flex items-center justify-between gap-3"><div class="flex items-center gap-2 min-w-0"><button aria-label="Kembali" class="w-11 h-11 -ml-1 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="Bank Aspirasi Polimedia Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEjgKinG2SGAYta1cSZTS5GR3ny687wKpKanL9wfPa8te3_wjo85hR5ZOWp4wiwzkVJWfLwjZYXNnk4L0jAO-PL04uD67N0wc2HwJ15aCHW9iAShy30WSTlYpkHfVrdzrObn39ZsdFrjRLB-Q8E71Wp-l_f1ibrT8dCSBXsPXwipJRXbZgYjVWv0MtJlpinM6tK_jTM-SYTpNgYtKZHpUKrKxnEnBp8n5gVAD15TtEQt6TEZEaxSiK"/><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Detail Aspirasi</h1></div><div class="flex items-center flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTN1MZxz3cvsDoOUt0C5yTHjuWT7-BB56aFGUqiyzKLHCaph5bMiohmIsGbhlVgBRekjmD9U1mO8du7qHt5K31JebPbIg4shtxQu86gBj_Kg7Sy8_gmoLjDuBAtJjn9QGdxw19qF9GDwm6TXvLou6rLu700UWw_lfdTm9G5ajyfr7_sPQh7qFbEg2wpOuScBxyO_CAOI4-tjgFjQa3HyPOFSUGzDQg1C1iZ7T8YtM"/></div></div></div></header><main class="flex-1 flex flex-col w-full bg-surface pt-16 pb-safe"><div class="flex flex-col w-full pb-8">
+<!-- Toast Feedback (Hidden by default, triggered on copy) -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-inverse-surface text-inverse-on-surface px-4 py-2 rounded-full font-label-md text-label-md flex items-center gap-2 shadow-lg transition-all duration-300 opacity-0 pointer-events-none -translate-y-2" id="copyToast">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">check_circle</span>
+<span>ID Aspirasi berhasil disalin!</span>
+</div>
+<div class="px-4 flex flex-col gap-4">
+<!-- Top Meta Card -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col gap-3.5 relative overflow-hidden">
+<!-- Ambient decorative gradient top edge -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-secondary-fixed/30 rounded-full blur-2xl pointer-events-none"></div>
+<!-- Pill Meta Badges -->
+<div class="flex items-center justify-between gap-2 flex-wrap relative z-10">
+<button class="group flex items-center gap-1.5 bg-surface-container-low px-2.5 py-1 rounded-full text-on-surface-variant font-label-sm text-label-sm active:scale-95 transition-transform" onclick="copyAspirationId()" title="Salin ID Aspirasi">
+<span class="font-medium text-primary tracking-wide">ID: <span id="aspirationIdVal">#ASP-2024-1082</span></span>
+<span class="material-symbols-outlined text-[14px] text-secondary group-hover:scale-110 transition-transform">content_copy</span>
+</button>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+          Fasilitas
+        </span>
+</div>
+<!-- Submission Timestamp -->
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]">schedule</span>
+<span>18 Oktober 2024 • 10:45 WIB</span>
+</div>
+<!-- Title -->
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold leading-snug">
+        Perbaikan AC &amp; Proyektor Lab Multimedia Gd. B Lt. 3
+      </h2>
+<!-- Location Strip -->
+<div class="flex items-start gap-2 bg-surface-container-low/70 p-3 rounded-lg text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary flex-shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm font-semibold text-primary">Lokasi Masalah</span>
+<span class="font-body-sm text-body-sm text-on-surface line-clamp-2">Gedung B, Lantai 3, Lab Audio Visual &amp; Multimedia</span>
+</div>
+</div>
+</div>
+<!-- Status Timeline Section -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<h3 class="font-title-md text-title-md text-primary font-semibold">Status Penanganan</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container-low px-2 py-0.5 rounded-full font-medium">3 dari 4 Tahap</span>
+</div>
+<!-- Vertical Interactive Tracking Stepper -->
+<div class="relative flex flex-col pl-1">
+<!-- Connecting Vertical Background Line -->
+<div class="absolute left-[17px] top-4 bottom-4 w-0.5 bg-surface-container-highest"></div>
+<!-- Step 1: Aspirasi Dikirim (Completed) -->
+<div class="relative flex items-start gap-3.5 pb-6 group">
+<div class="relative z-10 w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm flex-shrink-0">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 flex-1 pt-0.5">
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<span class="font-title-sm text-title-sm font-semibold text-primary">Aspirasi Dikirim</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">18 Okt • 10:45</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Laporan berhasil diterima sistem</p>
+</div>
+</div>
+<!-- Step 2: Menunggu Verifikasi (Completed) -->
+<div class="relative flex items-start gap-3.5 pb-6 group">
+<div class="relative z-10 w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm flex-shrink-0">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 flex-1 pt-0.5">
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<span class="font-title-sm text-title-sm font-semibold text-primary">Menunggu Verifikasi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">18 Okt • 14:20</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Diverifikasi oleh BEM / Senat Mahasiswa Polimedia</p>
+</div>
+</div>
+<!-- Step 3: Sedang Diproses (Active In-Progress) -->
+<div class="relative flex items-start gap-3.5 pb-6 group">
+<!-- Animated Pulsing Circle -->
+<div class="relative z-10 w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm flex-shrink-0">
+<div class="relative w-7 h-7 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-40 animate-ping"></span>
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">build</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 flex-1 pt-0.5">
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<div class="flex items-center gap-1.5">
+<span class="font-title-sm text-title-sm font-semibold text-secondary">Sedang Diproses</span>
+<span class="inline-block w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+</div>
+<span class="font-label-sm text-label-sm font-medium text-secondary">19 Okt • 09:00</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mt-0.5 font-medium">
+              Diteruskan ke Bagian Umum &amp; Sarana Prasarana Polimedia
+            </p>
+</div>
+</div>
+<!-- Step 4: Selesai (Pending) -->
+<div class="relative flex items-start gap-3.5 group opacity-60">
+<div class="relative z-10 w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm flex-shrink-0">
+<div class="w-7 h-7 rounded-full bg-surface-container-high flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[15px]">flag</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0 flex-1 pt-0.5">
+<div class="flex items-center justify-between gap-2">
+<span class="font-title-sm text-title-sm font-semibold text-outline">Selesai</span>
+<span class="font-label-sm text-label-sm text-outline">Menunggu</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              Tindak lanjut teknisi dan konfirmasi penyelesaian
+            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Admin Response Section -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col gap-3 relative overflow-hidden">
+<!-- Visual accent ribbon -->
+<div class="absolute top-0 left-0 bottom-0 w-1.5 bg-secondary"></div>
+<!-- Badge row -->
+<div class="flex items-center justify-between gap-2 flex-wrap pl-1.5">
+<div class="flex items-center gap-1.5 bg-primary text-on-primary px-2.5 py-1 rounded-full font-label-sm text-label-sm shadow-xs">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-semibold tracking-tight">Bagian Sarpras POLIMEDIA</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tanggapan Resmi</span>
+</div>
+<!-- Response message quote -->
+<div class="bg-surface-container-low rounded-xl p-3.5 pl-4 text-on-surface font-body-md text-body-md leading-relaxed relative">
+<span class="material-symbols-outlined text-secondary/30 absolute right-2.5 bottom-1.5 text-[28px] select-none pointer-events-none">format_quote</span>
+<p class="relative z-10 text-on-surface">
+          “Terima kasih atas laporannya. Tim teknisi Sarpras telah menjadwalkan pengecekan unit pendingin AC dan penggantian bohlam proyektor pada <strong class="font-semibold text-primary">Selasa, 22 Oktober 2024</strong>.”
+        </p>
+</div>
+<!-- Responder Persona -->
+<div class="flex items-center gap-3 pt-1 pl-1.5">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed flex-shrink-0 font-headline-sm text-headline-sm font-bold shadow-xs">
+          BS
+        </div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-title-sm text-title-sm font-bold text-primary truncate">Ir. Bambang S., M.T.</span>
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Kabag Umum • 19 Okt 2024</span>
+</div>
+</div>
+</div>
+<!-- Attachment Preview Section -->
+<div class="bg-surface-container-lowest rounded-xl p-5 shadow-sm flex flex-col gap-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">attach_file</span>
+<h3 class="font-title-md text-title-md text-primary font-semibold">Lampiran Bukti (2)</h3>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sentuh untuk buka</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<!-- Photo Attachment Thumbnail -->
+<button class="flex flex-col bg-surface-container-low rounded-xl overflow-hidden group text-left transition-all active:scale-[0.98] shadow-xs" onclick="openModal('imgModal')">
+<div class="relative w-full h-28 overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="High-resolution documentary photo of a malfunctioning wall air conditioner unit inside a creative university multimedia laboratory classroom with ceiling projector, natural daylight through tall windows, slate blue color tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuctW5Rt1e4S4apwMexEFltyCqXAhZxmSyNyTfkdAIXgDrQoli9AnE31weOnX17bJwPVB2uflTV5rMW_topbKVED0aJnsRrp1bBD4UQYzKnslzRs8yxeH3c8O8i1VnFMwABlc8WnXNVzRJ5SR4PrRcBmIvr1m5WTeGRaepKKtttz01ao1y1_e7q5Me0I8Zn2D0Rd6twjygnxKqVCjO6YwAJsJT3U_mcxcJthmnzSM"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary bg-primary/70 p-1.5 rounded-full text-[20px]">zoom_in</span>
+</div>
+<span class="absolute top-2 right-2 bg-inverse-surface/80 text-inverse-on-surface text-[10px] font-medium px-1.5 py-0.5 rounded-full backdrop-blur-xs">JPG</span>
+</div>
+<div class="p-2.5 flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary truncate">kondisi_lab_ac.jpg</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">1.8 MB • Foto Bukti</span>
+</div>
+</button>
+<!-- PDF Document Attachment Thumbnail -->
+<a class="flex flex-col bg-surface-container-low rounded-xl overflow-hidden group text-left transition-all active:scale-[0.98] shadow-xs" href="#download-pdf" onclick="event.preventDefault(); triggerPdfAlert();">
+<div class="w-full h-28 bg-surface-container flex flex-col items-center justify-center relative p-3">
+<div class="w-12 h-12 rounded-xl bg-error-container text-on-error-container flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">picture_as_pdf</span>
+</div>
+<span class="absolute top-2 right-2 bg-inverse-surface/80 text-inverse-on-surface text-[10px] font-medium px-1.5 py-0.5 rounded-full backdrop-blur-xs">PDF</span>
+</div>
+<div class="p-2.5 flex flex-col">
+<span class="font-label-sm text-label-sm font-semibold text-primary truncate">laporan_kerusakan.pdf</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">420 KB • Dokumen</span>
+</div>
+</a>
+</div>
+</div>
+<!-- Community Upvote & Support Pill Card -->
+<div class="bg-surface-container-low rounded-xl p-4 flex items-center justify-between gap-3 shadow-xs">
+<div class="flex items-center gap-3">
+<button aria-label="Dukung aspirasi ini" class="w-11 h-11 rounded-full bg-surface-container-lowest text-secondary flex items-center justify-center shadow-xs active:scale-90 transition-transform" id="upvoteBtn" onclick="toggleUpvote()">
+<span class="material-symbols-outlined text-[22px]" id="upvoteIcon">thumb_up</span>
+</button>
+<div class="flex flex-col">
+<span class="font-title-sm text-title-sm font-bold text-primary"><span id="voteCount">48</span> Mahasiswa Mendukung</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bantu dorong prioritas penanganan</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold bg-surface-container-lowest px-2.5 py-1 rounded-full">Trending</span>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-2.5 pt-2">
+<!-- Secondary Action: Bagikan Status -->
+<button class="w-full h-12 rounded-full bg-secondary text-on-secondary font-label-lg text-label-lg font-semibold flex items-center justify-center gap-2 shadow-sm active:bg-secondary-container transition-colors" onclick="shareStatus()">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span>Bagikan Status / Laporkan Update</span>
+</button>
+<!-- Primary Outlined / Secondary Button: Kembali ke Riwayat -->
+<button class="w-full h-12 rounded-full bg-surface-container-low text-primary font-label-lg text-label-lg font-semibold flex items-center justify-center gap-2 active:bg-surface-container-high transition-colors" onclick="history.back()">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Kembali ke Riwayat</span>
+</button>
+</div>
+</div>
+<!-- Image Lightbox Modal -->
+<div class="fixed inset-0 z-50 bg-primary/80 backdrop-blur-sm hidden items-center justify-center p-4" id="imgModal" onclick="closeModal('imgModal')">
+<div class="relative max-w-sm w-full bg-surface-container-lowest rounded-2xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+<div class="p-3 bg-surface-container flex items-center justify-between">
+<span class="font-title-sm text-title-sm font-semibold text-primary truncate">kondisi_lab_ac.jpg</span>
+<button class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-high" onclick="closeModal('imgModal')">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="w-full h-72 bg-black flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-contain" data-alt="Clear detailed closeup photograph of the projector lens and leaking split air conditioning in a university multimedia production lab room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWERcqJvJHXx8XTYy1uYOYsjEJPcAKvvfZU3dxWbeRfgY7MRqqqnWXzUPcPN7XfKoD1jKrS5lLy1KoTffZk6iPqBneucQn_BL0IjBw8m5prS1igNcsKCfJVqNDHFu4PDqRZ4WQoIM7vqmPnEG6gnOctKvbMk1ef2sqG5-QBXCy_HmHPBbJwNykyoOS1JJO_BeXIiNRqy6Eyt6zZhTaTe1W-wlBP7XKdsYfq46XSbE"/>
+</div>
+<div class="p-4 flex items-center justify-between bg-surface-container-lowest">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Foto diambil: 18 Okt 2024</span>
+<button class="px-4 py-1.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-semibold" onclick="closeModal('imgModal')">Tutup</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function copyAspirationId() {
+    const idText = document.getElementById('aspirationIdVal').innerText;
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(idText);
+    }
+    const toast = document.getElementById('copyToast');
+    toast.classList.remove('opacity-0', '-translate-y-2', 'pointer-events-none');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    setTimeout(() => {
+      toast.classList.add('opacity-0', '-translate-y-2', 'pointer-events-none');
+      toast.classList.remove('opacity-100', 'translate-y-0');
+    }, 2200);
+  }
+
+  let hasUpvoted = false;
+  function toggleUpvote() {
+    const countEl = document.getElementById('voteCount');
+    const iconEl = document.getElementById('upvoteIcon');
+    const btnEl = document.getElementById('upvoteBtn');
+    let current = parseInt(countEl.innerText, 10);
+    if (!hasUpvoted) {
+      countEl.innerText = current + 1;
+      iconEl.style.fontVariationSettings = "'FILL' 1";
+      btnEl.classList.add('bg-secondary', 'text-on-secondary');
+      btnEl.classList.remove('bg-surface-container-lowest', 'text-secondary');
+      hasUpvoted = true;
+    } else {
+      countEl.innerText = current - 1;
+      iconEl.style.fontVariationSettings = "'FILL' 0";
+      btnEl.classList.remove('bg-secondary', 'text-on-secondary');
+      btnEl.classList.add('bg-surface-container-lowest', 'text-secondary');
+      hasUpvoted = false;
+    }
+  }
+
+  function shareStatus() {
+    if (navigator.share) {
+      navigator.share({
+        title: 'Bank Aspirasi Polimedia: #ASP-2024-1082',
+        text: 'Pantau perkembangan aspirasi perbaikan AC & Proyektor Lab Multimedia Gd. B Lt. 3',
+        url: window.location.href,
+      }).catch(() => {});
+    } else {
+      copyAspirationId();
+    }
+  }
+
+  function triggerPdfAlert() {
+    const toast = document.getElementById('copyToast');
+    toast.querySelector('span:last-child').innerText = 'Mengunduh laporan_kerusakan.pdf...';
+    toast.classList.remove('opacity-0', '-translate-y-2', 'pointer-events-none');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    setTimeout(() => {
+      toast.classList.add('opacity-0', '-translate-y-2', 'pointer-events-none');
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.querySelector('span:last-child').innerText = 'ID Aspirasi berhasil disalin!';
+    }, 2200);
+  }
+
+  function openModal(id) {
+    const m = document.getElementById(id);
+    m.classList.remove('hidden');
+    m.classList.add('flex');
+  }
+
+  function closeModal(id) {
+    const m = document.getElementById(id);
+    m.classList.add('hidden');
+    m.classList.remove('flex');
+  }
+</script></main>
+<script src="app.js"></script>
+</body></html>

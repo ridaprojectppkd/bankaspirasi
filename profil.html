@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    name="viewport" />
+  <meta content="mobile_tab" name="shell-type" />
+  <title>Bank Aspirasi Polimedia</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        min-height: 100%;
+      }
+
+      body {
+        overscroll-behavior-y: none;
+      }
+
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+
+      .pt-safe {
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-primary-container": "#7d93b7", "primary-fixed": "#d5e3ff", "tertiary": "#001827", "secondary-fixed": "#dbe1ff", "on-primary-fixed": "#021c3a", "tertiary-fixed-dim": "#89ceff", "surface": "#f8f9ff", "on-secondary-fixed-variant": "#003ea8", "surface-variant": "#d3e4fe", "on-secondary-container": "#fefcff", "inverse-surface": "#213145", "primary-fixed-dim": "#b2c7ee", "surface-container-low": "#eff4ff", "inverse-on-surface": "#eaf1ff", "on-surface-variant": "#44474e", "surface-dim": "#cbdbf5", "on-tertiary": "#ffffff", "surface-container": "#e5eeff", "secondary-container": "#316bf3", "on-tertiary-fixed-variant": "#004c6e", "on-background": "#0b1c30", "primary": "#001632", "on-secondary-fixed": "#00174b", "surface-tint": "#4a5f81", "on-primary-fixed-variant": "#324768", "on-tertiary-fixed": "#001e2f", "on-secondary": "#ffffff", "surface-bright": "#f8f9ff", "background": "#f8f9ff", "surface-container-high": "#dce9ff", "on-surface": "#0b1c30", "primary-container": "#142b4a", "on-primary": "#ffffff", "tertiary-container": "#002e45", "surface-container-highest": "#d3e4fe", "error": "#ba1a1a", "inverse-primary": "#b2c7ee", "secondary": "#0051d5", "on-tertiary-container": "#009bdc", "on-error-container": "#93000a", "outline-variant": "#c4c6ce", "tertiary-fixed": "#c9e6ff", "outline": "#74777e", "error-container": "#ffdad6", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "secondary-fixed-dim": "#b4c5ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "1rem", "margin": "1rem", "space-sm": "0.5rem", "space-lg": "1.25rem", "gutter": "1rem", "space-xl": "1.5rem", "space-xs": "0.25rem" }, fontFamily: { "label-lg": ["Inter"], "headline-lg": ["Space Grotesk"], "headline-md": ["Space Grotesk"], "label-md": ["Inter"], "title-md": ["Inter"], "body-lg": ["Inter"], "body-sm": ["Inter"], "headline-sm": ["Space Grotesk"], "display-lg": ["Space Grotesk"], "body-md": ["Inter"], "title-sm": ["Inter"], "label-sm": ["Inter"] }, fontSize: { "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "title-sm": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }] } } } };</script>
+</head>
+
+<body class="bg-surface font-body-md text-body-md text-on-surface antialiased flex flex-col min-h-screen">
+  <header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="pt-safe">
+      <div class="h-6 px-6 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+        <span>09:41</span>
+        <div class="flex items-center gap-1.5"><span
+            class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span
+            class="material-symbols-outlined text-[14px]">wifi</span><span
+            class="material-symbols-outlined text-[14px]">battery_full</span></div>
+      </div>
+      <div class="h-16 px-4 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5 min-w-0"><img alt="Bank Aspirasi Polimedia Logo"
+            class="h-8 w-auto object-contain flex-shrink-0"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxzWSUQSbL73d4nP6K9QdSzeB9d2RNVwFlxfXHfXOEPO93_B0oIU9OdyDlf2gNBmuaMUEqhP4Nn42y-lrLAEIZLon0GRmUWtcwozoM6-4v8SpkQHyg62wu4gc8GpMczRQgPudufmlkpMTJR0i0mEDHnzEm6CN-wz6VNM1wTi2evPe4qCWTpYNjreaDkHtkTrokISpz9b1rzxFvy-Y1X0ahZYw89d7sZ7sSGz6RQl0_Akzb6bE3LFc6" />
+          <div class="flex flex-col min-w-0"><span
+              class="font-label-sm text-label-sm text-secondary truncate uppercase tracking-wider">Bank Aspirasi</span>
+            <h1 class="font-headline-sm text-headline-sm text-on-surface truncate leading-tight">Profil</h1>
+          </div>
+        </div>
+        <div class="flex items-center gap-1 flex-shrink-0"><button aria-label="Notifikasi"
+            class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors"><span
+              class="material-symbols-outlined text-[22px]">notifications</span></button><button
+            aria-label="Profil Mahasiswa" class="w-11 h-11 flex items-center justify-center rounded-full"><img
+              alt="Profile" class="w-8 h-8 rounded-full object-cover"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTN1MZxz3cvsDoOUt0C5yTHjuWT7-BB56aFGUqiyzKLHCaph5bMiohmIsGbhlVgBRekjmD9U1mO8du7qHt5K31JebPbIg4shtxQu86gBj_Kg7Sy8_gmoLjDuBAtJjn9QGdxw19qF9GDwm6TXvLou6rLu700UWw_lfdTm9G5ajyfr7_sPQh7qFbEg2wpOuScBxyO_CAOI4-tjgFjQa3HyPOFSUGzDQg1C1iZ7T8YtM" /></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="flex-1 flex flex-col w-full bg-surface pt-16 pb-20">
+    <div class="flex flex-col w-full px-4 py-4 space-y-4">
+      <!-- Top Profile Card -->
+      <div class="relative bg-surface-container-lowest rounded-2xl p-5 shadow-sm overflow-hidden">
+        <!-- Subtle Decorative Background Glow -->
+        <div
+          class="absolute -top-12 -right-12 w-36 h-36 bg-surface-container-high rounded-full blur-2xl opacity-60 pointer-events-none">
+        </div>
+        <div
+          class="absolute top-20 -left-10 w-28 h-28 bg-secondary-fixed/30 rounded-full blur-xl opacity-40 pointer-events-none">
+        </div>
+        <div class="relative flex flex-col items-center text-center">
+          <!-- Avatar Section with Verified Badge -->
+          <div class="relative mb-3.5">
+            <div class="w-24 h-24 rounded-full p-1 bg-gradient-to-tr from-secondary to-primary-container shadow-md">
+              <img alt="Profil Rida Dzakiyyah" class="w-full h-full rounded-full object-cover bg-surface-container-low"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA56M1atK4ZsQ0cdtQqvc-DHyg1tXtbj99qUf6E9Wc53PneP0HxDfJaE2tOPfriGmeDrrcHEALw-bnjgCerFwiMh-92kew05RSjqK3Z_P9BwC0I6JGWHZoMa61vseUaZwxuLnnEcyYZ8OO4hY7ORQK9gx0Y0v2jv4lx5Zko7lwl9p8wh9-V82i5Fyz-3Rcse9sWDCXy5kRq7kcZ-Tcp1QZUhlTjLCV1p4V0gwHn2MtsZpYwHFOVYPjv" />
+            </div>
+            <!-- Verified Checkmark Badge -->
+            <div
+              class="absolute bottom-0 right-0 w-7 h-7 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shadow-md"
+              title="Mahasiswa Terverifikasi">
+              <span class="material-symbols-outlined text-[17px]"
+                style="font-variation-settings: 'FILL' 1;">verified</span>
+            </div>
+          </div>
+          <!-- Student Name -->
+          <h2 class="font-headline-md text-headline-md text-primary font-bold tracking-tight mb-1">
+            Rida Dzakiyyah
+          </h2>
+          <!-- NIM with interactive copy trigger -->
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container rounded-full mb-2.5">
+            <span class="material-symbols-outlined text-[14px] text-on-surface-variant">badge</span>
+            <span class="font-label-md text-label-md text-on-surface font-semibold tracking-wider"
+              id="nim-text">2108411032</span>
+            <button aria-label="Salin NIM"
+              class="flex items-center justify-center w-5 h-5 rounded-full hover:bg-surface-container-highest transition-colors active:scale-90"
+              id="copy-nim-btn">
+              <span class="material-symbols-outlined text-[14px] text-on-surface-variant"
+                id="copy-icon">content_copy</span>
+            </button>
+          </div>
+          <!-- Academic Program & Institution -->
+          <p class="font-title-sm text-title-sm text-on-surface mb-0.5">
+            Teknologi Rekayasa Multimedia (TRM)
+          </p>
+          <p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+            Politeknik Negeri Media Kreatif (POLIMEDIA)
+          </p>
+          <!-- Status Pill -->
+          <div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-container-low rounded-full">
+            <span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+            <span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider">
+              Mahasiswa Aktif • Semester 6
+            </span>
+          </div>
+        </div>
+      </div>
+      <!-- Quick Stats Pill Row / Mosaic Banner -->
+      <div class="grid grid-cols-3 gap-2.5">
+        <div
+          class="bg-surface-container-lowest rounded-xl p-3 flex flex-col items-center justify-center text-center shadow-sm">
+          <div
+            class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary mb-1.5">
+            <span class="material-symbols-outlined text-[18px]">campaign</span>
+          </div>
+          <span class="font-headline-sm text-headline-sm text-primary font-bold leading-tight">12</span>
+          <span class="font-label-sm text-label-sm text-on-surface-variant text-center mt-0.5">Aspirasi</span>
+        </div>
+        <div
+          class="bg-surface-container-lowest rounded-xl p-3 flex flex-col items-center justify-center text-center shadow-sm">
+          <div
+            class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary mb-1.5">
+            <span class="material-symbols-outlined text-[18px]"
+              style="font-variation-settings: 'FILL' 1;">task_alt</span>
+          </div>
+          <span class="font-headline-sm text-headline-sm text-secondary font-bold leading-tight">8</span>
+          <span class="font-label-sm text-label-sm text-on-surface-variant text-center mt-0.5">Selesai</span>
+        </div>
+        <div
+          class="bg-surface-container-lowest rounded-xl p-3 flex flex-col items-center justify-center text-center shadow-sm">
+          <div
+            class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container mb-1.5">
+            <span class="material-symbols-outlined text-[18px]">speed</span>
+          </div>
+          <span class="font-headline-sm text-headline-sm text-primary-container font-bold leading-tight">94%</span>
+          <span class="font-label-sm text-label-sm text-on-surface-variant text-center mt-0.5">Respon</span>
+        </div>
+      </div>
+      <!-- Civic Engagement Mini Banner (Moments of Delight) -->
+      <div class="bg-surface-container-high/60 rounded-xl p-3.5 flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center flex-shrink-0 shadow-sm">
+          <span class="material-symbols-outlined text-[20px]"
+            style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="font-title-sm text-title-sm text-on-surface leading-tight truncate">Kontributor Aspirasi Teraktif
+          </p>
+          <p class="font-body-sm text-body-sm text-on-surface-variant truncate">Suaramu membantu membenahi fasilitas
+            kampus!</p>
+        </div>
+        <span class="material-symbols-outlined text-[18px] text-on-surface-variant">keyboard_arrow_right</span>
+      </div>
+      <!-- Menu List Section -->
+      <div class="space-y-2">
+        <h3 class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant px-1 font-semibold">
+          Akun &amp; Pengaturan
+        </h3>
+        <!-- Menu 1: Informasi Akun -->
+        <a class="group flex items-center gap-3.5 bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm hover:bg-surface-container-low transition-all active:scale-[0.99]"
+          href="#">
+          <div
+            class="w-11 h-11 rounded-xl bg-surface-container-high text-primary flex items-center justify-center flex-shrink-0 group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+            <span class="material-symbols-outlined text-[22px]">contact_page</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div
+              class="font-title-sm text-title-sm text-on-surface font-semibold truncate group-hover:text-secondary transition-colors">
+              Informasi Akun
+            </div>
+            <div class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">
+              Data diri, email kampus, kontak darurat
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[20px] text-outline-variant group-hover:text-secondary group-hover:translate-x-0.5 transition-all">
+            chevron_right
+          </span>
+        </a>
+        <!-- Menu 2: Pengaturan -->
+        <a class="group flex items-center gap-3.5 bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm hover:bg-surface-container-low transition-all active:scale-[0.99]"
+          href="#">
+          <div
+            class="w-11 h-11 rounded-xl bg-surface-container-high text-primary flex items-center justify-center flex-shrink-0 group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+            <span class="material-symbols-outlined text-[22px]">tune</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div
+              class="font-title-sm text-title-sm text-on-surface font-semibold truncate group-hover:text-secondary transition-colors">
+              Pengaturan
+            </div>
+            <div class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">
+              Notifikasi, preferensi privasi, bahasa
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[20px] text-outline-variant group-hover:text-secondary group-hover:translate-x-0.5 transition-all">
+            chevron_right
+          </span>
+        </a>
+        <!-- Menu 3: Bantuan & FAQ -->
+        <a class="group flex items-center gap-3.5 bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm hover:bg-surface-container-low transition-all active:scale-[0.99]"
+          href="#">
+          <div
+            class="w-11 h-11 rounded-xl bg-surface-container-high text-primary flex items-center justify-center flex-shrink-0 group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+            <span class="material-symbols-outlined text-[22px]">support_agent</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div
+              class="font-title-sm text-title-sm text-on-surface font-semibold truncate group-hover:text-secondary transition-colors">
+              Bantuan &amp; FAQ
+            </div>
+            <div class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">
+              Pedoman aspirasi, ketentuan DEMA, kontak admin
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[20px] text-outline-variant group-hover:text-secondary group-hover:translate-x-0.5 transition-all">
+            chevron_right
+          </span>
+        </a>
+        <!-- Menu 4: Keluar (Danger State) -->
+        <button
+          class="w-full text-left group flex items-center gap-3.5 bg-surface-container-lowest p-3.5 rounded-2xl shadow-sm hover:bg-error-container/20 transition-all active:scale-[0.99]"
+          id="logout-btn">
+          <div
+            class="w-11 h-11 rounded-xl bg-error-container text-error flex items-center justify-center flex-shrink-0 group-hover:bg-error group-hover:text-on-error transition-colors">
+            <span class="material-symbols-outlined text-[22px]">logout</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="font-title-sm text-title-sm text-error font-semibold truncate">
+              Keluar
+            </div>
+            <div class="font-body-sm text-body-sm text-on-surface-variant truncate mt-0.5">
+              Keluar dari akun mahasiswa
+            </div>
+          </div>
+          <span
+            class="material-symbols-outlined text-[20px] text-outline-variant group-hover:text-error group-hover:translate-x-0.5 transition-all">
+            chevron_right
+          </span>
+        </button>
+      </div>
+      <!-- App Version Info Footer -->
+      <div class="pt-4 pb-2 flex flex-col items-center text-center space-y-1">
+        <div class="flex items-center gap-1.5 text-on-surface-variant font-label-md text-label-md">
+          <span class="material-symbols-outlined text-[15px] text-secondary">verified_user</span>
+          <span class="font-semibold text-on-surface">Bank Aspirasi POLIMEDIA</span>
+          <span>v1.2.0</span>
+          <span class="text-outline-variant">(Build 202410)</span>
+        </div>
+        <p class="font-label-sm text-label-sm text-on-surface-variant max-w-[280px]">
+          Kementerian Kominfo &amp; DEMA Polimedia Kreatif
+        </p>
+      </div>
+    </div>
+    <!-- Inline micro-interaction script for copy & feedback -->
+    <script>
+      (function () {
+        const copyBtn = document.getElementById('copy-nim-btn');
+        const copyIcon = document.getElementById('copy-icon');
+        const nimText = document.getElementById('nim-text');
+        const logoutBtn = document.getElementById('logout-btn');
+
+        if (copyBtn && nimText && copyIcon) {
+          copyBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            const textToCopy = nimText.textContent.trim();
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(textToCopy).then(showSuccess);
+            } else {
+              showSuccess();
+            }
+
+            function showSuccess() {
+              copyIcon.textContent = 'check';
+              copyIcon.classList.add('text-secondary');
+              setTimeout(function () {
+                copyIcon.textContent = 'content_copy';
+                copyIcon.classList.remove('text-secondary');
+              }, 1800);
+            }
+          });
+        }
+
+        if (logoutBtn) {
+          logoutBtn.addEventListener('click', function () {
+            if (confirm('Apakah kamu yakin ingin keluar dari akun Bank Aspirasi?')) {
+              window.location.href = 'login.html';
+            }
+          });
+        }
+      })();
+    </script>
+  </main>
+  <nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]"
+    data-active-classes="text-secondary">
+    <div class="h-20 px-3 flex items-center justify-around"><a
+        class="flex flex-col items-center justify-center w-16 h-12 rounded-xl text-on-surface-variant hover:text-on-surface transition-colors"
+        data-path="beranda" href="beranda.html"><span class="material-symbols-outlined text-[24px]">home</span><span
+          class="font-label-sm text-label-sm mt-0.5">Beranda</span></a><a
+        class="flex flex-col items-center justify-center w-16 h-12 rounded-xl text-on-surface-variant hover:text-on-surface transition-colors"
+        data-path="aspirasi" href="buat-aspirasi.html"><span
+          class="material-symbols-outlined text-[24px]">post_add</span><span
+          class="font-label-sm text-label-sm mt-0.5">Aspirasi</span></a><a
+        class="relative flex flex-col items-center justify-center w-16 h-12 rounded-xl text-on-surface-variant hover:text-on-surface transition-colors"
+        data-path="riwayat" href="riwayat.html">
+        <div class="relative flex items-center justify-center"><span
+            class="material-symbols-outlined text-[24px]">history</span><span
+            class="absolute -top-1 -right-1.5 w-4 h-4 rounded-full bg-secondary text-on-secondary font-label-sm text-[10px] flex items-center justify-center">3</span>
+        </div><span class="font-label-sm text-label-sm mt-0.5">Riwayat</span>
+      </a><a aria-current="page"
+        class="flex flex-col items-center justify-center w-16 h-12 rounded-xl transition-colors text-secondary"
+        data-path="profil" href="profil.html"><span class="material-symbols-outlined text-[24px]">person</span><span
+          class="font-label-sm text-label-sm mt-0.5">Profil</span></a></div>
+  </nav>
+  <script src="app.js"></script>
+</body>
+
+</html>
